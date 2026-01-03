@@ -4,7 +4,8 @@ build_*/
 install/
 bin/
 lib/
-
+x64/
+result/
 # Visual Studio
 .vs/
 *.user
@@ -18,6 +19,7 @@ CMakeFiles/
 cmake_install.cmake
 CTestTestfile.cmake
 *.cmake
+CMakeLists.txt
 
 # Compiled files
 *.o
