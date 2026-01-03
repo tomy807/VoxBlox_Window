@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{988971ed-e888-4b9f-aec2-eb338b9452a6}</ProjectGuid>
+    <RootNamespace>Voxgraph</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;_USE_MATH_DEFINES;NOMINMAX;_SILENCE_CXX17_SHARED_PTR_UNIQUE_DEPRECATION_WARNING;GLOG_USE_GLOG_EXPORT;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>$(SolutionDir)minkindr\include;$(SolutionDir)voxblox\voxblox\include;$(SolutionDir)cblox\include;$(SolutionDir)eigen;$(SolutionDir)3rdparty\include;$(SolutionDir)voxgraph\voxgraph\include</AdditionalIncludeDirectories>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>$(SolutionDir)3rdparty\lib</AdditionalLibraryDirectories>
+      <AdditionalDependencies>abseil_dll.lib;absl_decode_rust_punycode.lib;absl_demangle_rust.lib;absl_flags_commandlineflag.lib;absl_flags_commandlineflag_internal.lib;absl_flags_config.lib;absl_flags_internal.lib;absl_flags_marshalling.lib;absl_flags_parse.lib;absl_flags_private_handle_accessor.lib;absl_flags_program_name.lib;absl_flags_reflection.lib;absl_flags_usage.lib;absl_flags_usage_internal.lib;absl_hashtable_profiler.lib;absl_log_flags.lib;absl_log_internal_structured_proto.lib;absl_poison.lib;absl_profile_builder.lib;absl_random_internal_entropy_pool.lib;absl_tracing_internal.lib;absl_utf8_for_code_point.lib;gflags.lib;glog.lib;libprotobuf-lite.lib;libprotobuf.lib;libprotoc.lib;utf8_range.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;_USE_MATH_DEFINES;NOMINMAX;_SILENCE_CXX17_SHARED_PTR_UNIQUE_DEPRECATION_WARNING;GLOG_USE_GLOG_EXPORT;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>$(SolutionDir)minkindr\include;$(SolutionDir)voxblox\voxblox\include;$(SolutionDir)cblox\include;$(SolutionDir)eigen;$(SolutionDir)3rdparty\include;$(SolutionDir)voxgraph\voxgraph\include;$(SolutionDir)3rdparty\include\ceres;$(SolutionDir)3rdparty\include\glog;$(SolutionDir)3rdparty\include\gflags;$(SolutionDir)voxgraph\voxgraph;$(SolutionDir)voxgraph\;$(SolutionDir)voxgraph_core\include\;$(SolutionDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>$(SolutionDir)3rdparty\lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>abseil_dll.lib;absl_decode_rust_punycode.lib;absl_demangle_rust.lib;absl_flags_commandlineflag.lib;absl_flags_commandlineflag_internal.lib;absl_flags_config.lib;absl_flags_internal.lib;absl_flags_marshalling.lib;absl_flags_parse.lib;absl_flags_private_handle_accessor.lib;absl_flags_program_name.lib;absl_flags_reflection.lib;absl_flags_usage.lib;absl_flags_usage_internal.lib;absl_hashtable_profiler.lib;absl_log_flags.lib;absl_log_internal_structured_proto.lib;absl_poison.lib;absl_profile_builder.lib;absl_random_internal_entropy_pool.lib;absl_tracing_internal.lib;absl_utf8_for_code_point.lib;gflags.lib;glog.lib;libprotobuf-lite.lib;libprotobuf.lib;libprotoc.lib;utf8_range.lib;ceres.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="cblox\src\core\tsdf_esdf_submap.cpp" />
+    <ClCompile Include="cblox\src\core\tsdf_submap.cpp" />
+    <ClCompile Include="cblox\src\integrator\tsdf_submap_collection_integrator.cpp" />
+    <ClCompile Include="cblox\src\io\transformation_io.cpp" />
+    <ClCompile Include="cblox\src\mesh\submap_mesher.cpp" />
+    <ClCompile Include="cblox\src\utils\quat_transformation_protobuf_utils.cpp" />
+    <ClCompile Include="voxblox\voxblox\src\alignment\icp.cc" />
+    <ClCompile Include="voxblox\voxblox\src\core\block.cc" />
+    <ClCompile Include="voxblox\voxblox\src\core\esdf_map.cc" />
+    <ClCompile Include="voxblox\voxblox\src\core\tsdf_map.cc" />
+    <ClCompile Include="voxblox\voxblox\src\integrator\esdf_integrator.cc" />
+    <ClCompile Include="voxblox\voxblox\src\integrator\esdf_occ_integrator.cc" />
+    <ClCompile Include="voxblox\voxblox\src\integrator\integrator_utils.cc" />
+    <ClCompile Include="voxblox\voxblox\src\integrator\intensity_integrator.cc" />
+    <ClCompile Include="voxblox\voxblox\src\integrator\tsdf_integrator.cc" />
+    <ClCompile Include="voxblox\voxblox\src\io\mesh_ply.cc" />
+    <ClCompile Include="voxblox\voxblox\src\io\sdf_ply.cc" />
+    <ClCompile Include="voxblox\voxblox\src\mesh\marching_cubes.cc" />
+    <ClCompile Include="voxblox\voxblox\src\simulation\objects.cc" />
+    <ClCompile Include="voxblox\voxblox\src\simulation\simulation_world.cc" />
+    <ClCompile Include="voxblox\voxblox\src\utils\camera_model.cc" />
+    <ClCompile Include="voxblox\voxblox\src\utils\evaluation_utils.cc" />
+    <ClCompile Include="voxblox\voxblox\src\utils\layer_utils.cc" />
+    <ClCompile Include="voxblox\voxblox\src\utils\neighbor_tools.cc" />
+    <ClCompile Include="voxblox\voxblox\src\utils\protobuf_utils.cc" />
+    <ClCompile Include="voxblox\voxblox\src\utils\timing.cc" />
+    <ClCompile Include="voxblox\voxblox\src\utils\voxel_utils.cc" />
+    <ClCompile Include="Voxgraph.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="cblox\include\cblox\core\common.h" />
+    <ClInclude Include="cblox\include\cblox\core\submap.h" />
+    <ClInclude Include="cblox\include\cblox\core\submap_collection.h" />
+    <ClInclude Include="cblox\include\cblox\core\submap_collection_inl.h" />
+    <ClInclude Include="cblox\include\cblox\core\tsdf_esdf_submap.h" />
+    <ClInclude Include="cblox\include\cblox\core\tsdf_submap.h" />
+    <ClInclude Include="cblox\include\cblox\integrator\tsdf_submap_collection_integrator.h" />
+    <ClInclude Include="cblox\include\cblox\io\submap_io.h" />
+    <ClInclude Include="cblox\include\cblox\io\transformation_io.h" />
+    <ClInclude Include="cblox\include\cblox\mesh\submap_mesher.h" />
+    <ClInclude Include="cblox\include\cblox\mesh\submap_mesher_inl.h" />
+    <ClInclude Include="cblox\include\cblox\QuatTransformation.pb.h" />
+    <ClInclude Include="cblox\include\cblox\Submap.pb.h" />
+    <ClInclude Include="cblox\include\cblox\SubmapCollection.pb.h" />
+    <ClInclude Include="cblox\include\cblox\utils\quat_transformation_protobuf_utils.h" />
+    <ClInclude Include="minkindr\include\kindr\minimal\angle-axis.h" />
+    <ClInclude Include="minkindr\include\kindr\minimal\common.h" />
+    <ClInclude Include="minkindr\include\kindr\minimal\implementation\angle-axis-inl.h" />
+    <ClInclude Include="minkindr\include\kindr\minimal\implementation\quat-sim-transform-inl.h" />
+    <ClInclude Include="minkindr\include\kindr\minimal\implementation\quat-transformation-inl.h" />
+    <ClInclude Include="minkindr\include\kindr\minimal\implementation\rotation-quaternion-inl.h" />
+    <ClInclude Include="minkindr\include\kindr\minimal\implementation\transform-2d-inl.h" />
+    <ClInclude Include="minkindr\include\kindr\minimal\position.h" />
+    <ClInclude Include="minkindr\include\kindr\minimal\quat-sim-transform.h" />
+    <ClInclude Include="minkindr\include\kindr\minimal\quat-transformation.h" />
+    <ClInclude Include="minkindr\include\kindr\minimal\rotation-quaternion.h" />
+    <ClInclude Include="minkindr\include\kindr\minimal\transform-2d.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\Block.pb.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\alignment\icp.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\core\block.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\core\block_hash.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\core\block_inl.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\core\color.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\core\common.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\core\esdf_map.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\core\layer.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\core\layer_inl.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\core\occupancy_map.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\core\tsdf_map.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\core\voxel.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\integrator\esdf_integrator.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\integrator\esdf_occ_integrator.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\integrator\integrator_utils.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\integrator\intensity_integrator.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\integrator\merge_integration.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\integrator\occupancy_integrator.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\integrator\tsdf_integrator.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\interpolator\interpolator.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\interpolator\interpolator_inl.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\io\layer_io.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\io\layer_io_inl.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\io\mesh_ply.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\io\ply_writer.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\io\sdf_ply.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\Layer.pb.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\mesh\marching_cubes.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\mesh\mesh.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\mesh\mesh_integrator.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\mesh\mesh_layer.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\mesh\mesh_utils.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\simulation\objects.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\simulation\simulation_world.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\simulation\simulation_world_inl.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\test\layer_test_utils.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\utils\approx_hash_array.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\utils\bucket_queue.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\utils\camera_model.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\utils\color_maps.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\utils\distance_utils.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\utils\evaluation_utils.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\utils\layer_utils.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\utils\meshing_utils.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\utils\neighbor_tools.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\utils\planning_utils.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\utils\planning_utils_inl.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\utils\protobuf_utils.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\utils\timing.h" />
+    <ClInclude Include="voxblox\voxblox\include\voxblox\utils\voxel_utils.h" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

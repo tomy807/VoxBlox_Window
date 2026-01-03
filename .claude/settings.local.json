@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(tree:*)",
+      "Bash(find:*)",
+      "Bash(ls:*)",
+      "Bash(dir:*)",
+      "Bash(cat:*)",
+      "Bash(chmod +x \"D:\\\\02_WorkSpace\\\\CPP\\\\0002_VoxGraph\\\\Voxgraph\\\\build_linux_standalone.sh\")",
+      "Bash(cmake:*)",
+      "Bash(where protoc:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

@@ -1,0 +1,339 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="소스 파일">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="헤더 파일">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="리소스 파일">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Voxgraph.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="cblox\src\core\tsdf_esdf_submap.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="cblox\src\core\tsdf_submap.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="cblox\src\integrator\tsdf_submap_collection_integrator.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="cblox\src\io\transformation_io.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="cblox\src\mesh\submap_mesher.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="cblox\src\utils\quat_transformation_protobuf_utils.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="voxblox\voxblox\src\alignment\icp.cc">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="voxblox\voxblox\src\core\block.cc">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="voxblox\voxblox\src\core\esdf_map.cc">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="voxblox\voxblox\src\core\tsdf_map.cc">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="voxblox\voxblox\src\integrator\esdf_integrator.cc">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="voxblox\voxblox\src\integrator\esdf_occ_integrator.cc">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="voxblox\voxblox\src\integrator\integrator_utils.cc">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="voxblox\voxblox\src\integrator\intensity_integrator.cc">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="voxblox\voxblox\src\integrator\tsdf_integrator.cc">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="voxblox\voxblox\src\io\mesh_ply.cc">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="voxblox\voxblox\src\io\sdf_ply.cc">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="voxblox\voxblox\src\mesh\marching_cubes.cc">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="voxblox\voxblox\src\simulation\objects.cc">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="voxblox\voxblox\src\simulation\simulation_world.cc">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="voxblox\voxblox\src\utils\camera_model.cc">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="voxblox\voxblox\src\utils\evaluation_utils.cc">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="voxblox\voxblox\src\utils\layer_utils.cc">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="voxblox\voxblox\src\utils\neighbor_tools.cc">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="voxblox\voxblox\src\utils\protobuf_utils.cc">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="voxblox\voxblox\src\utils\timing.cc">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="voxblox\voxblox\src\utils\voxel_utils.cc">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="minkindr\include\kindr\minimal\transform-2d.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="minkindr\include\kindr\minimal\implementation\angle-axis-inl.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="minkindr\include\kindr\minimal\implementation\quat-sim-transform-inl.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="minkindr\include\kindr\minimal\implementation\quat-transformation-inl.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="minkindr\include\kindr\minimal\implementation\rotation-quaternion-inl.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="minkindr\include\kindr\minimal\implementation\transform-2d-inl.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="minkindr\include\kindr\minimal\angle-axis.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="minkindr\include\kindr\minimal\common.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="minkindr\include\kindr\minimal\position.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="minkindr\include\kindr\minimal\quat-sim-transform.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="minkindr\include\kindr\minimal\quat-transformation.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="minkindr\include\kindr\minimal\rotation-quaternion.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="cblox\include\cblox\core\common.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="cblox\include\cblox\core\submap.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="cblox\include\cblox\core\submap_collection.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="cblox\include\cblox\core\submap_collection_inl.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="cblox\include\cblox\core\tsdf_esdf_submap.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="cblox\include\cblox\core\tsdf_submap.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="cblox\include\cblox\integrator\tsdf_submap_collection_integrator.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="cblox\include\cblox\io\submap_io.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="cblox\include\cblox\io\transformation_io.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="cblox\include\cblox\mesh\submap_mesher.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="cblox\include\cblox\mesh\submap_mesher_inl.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="cblox\include\cblox\utils\quat_transformation_protobuf_utils.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\alignment\icp.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\core\block.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\core\block_hash.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\core\block_inl.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\core\color.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\core\common.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\core\esdf_map.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\core\layer.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\core\layer_inl.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\core\occupancy_map.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\core\tsdf_map.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\core\voxel.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\integrator\esdf_integrator.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\integrator\esdf_occ_integrator.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\integrator\integrator_utils.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\integrator\intensity_integrator.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\integrator\merge_integration.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\integrator\occupancy_integrator.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\integrator\tsdf_integrator.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\interpolator\interpolator.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\interpolator\interpolator_inl.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\io\layer_io.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\io\layer_io_inl.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\io\mesh_ply.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\io\ply_writer.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\io\sdf_ply.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\mesh\marching_cubes.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\mesh\mesh.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\mesh\mesh_integrator.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\mesh\mesh_layer.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\mesh\mesh_utils.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\simulation\objects.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\simulation\simulation_world.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\simulation\simulation_world_inl.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\test\layer_test_utils.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\utils\approx_hash_array.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\utils\bucket_queue.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\utils\camera_model.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\utils\color_maps.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\utils\distance_utils.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\utils\evaluation_utils.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\utils\layer_utils.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\utils\meshing_utils.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\utils\neighbor_tools.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\utils\planning_utils.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\utils\planning_utils_inl.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\utils\protobuf_utils.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\utils\timing.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\utils\voxel_utils.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="cblox\include\cblox\Submap.pb.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="cblox\include\cblox\QuatTransformation.pb.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\Block.pb.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="voxblox\voxblox\include\voxblox\Layer.pb.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="cblox\include\cblox\SubmapCollection.pb.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
